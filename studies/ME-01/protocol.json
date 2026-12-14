@@ -1,0 +1,10 @@
+{
+  "id": "ME-01",
+  "version": "1.0",
+  "evidence": "synthetic computational pilot",
+  "question": "Does wider load and slip excitation reduce held-out tyre-force error?",
+  "design": "Enumerate a load-sensitive tanh grid. Accept maximum residual <= 90 N on rounded synthetic observations. Compare narrow and enriched fits on withheld loads and slip, including an alternate arctangent law. Minimize worst surviving 90 N measurement bin to choose one extra reading.",
+  "primary_metric": "Out-of-sample force RMSE in N by law and retained model count.",
+  "reference": "https://arxiv.org/abs/2504.20863",
+  "scope": "Author-specified scenarios and parameters. Deterministic stress tests, no probabilistic or physical inference. Holdouts are design-excluded cases in the same codebase, not blinded external replications."
+}
