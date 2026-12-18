@@ -1,0 +1,191 @@
+{
+  "cases": [
+    {
+      "axle": "front",
+      "boundary_parameters": [
+        "C",
+        "E"
+      ],
+      "coefficients_BCDE": [
+        14.211269575391881,
+        2.9999999994019237,
+        0.7337237258963526,
+        -1.0
+      ],
+      "held_out_rmse_N": 0.0011142296854727855,
+      "iterations": 1825,
+      "selected": false,
+      "slip_half_width": 0.02,
+      "source_initial_sse_N2": 52858376.043032095,
+      "start": 0,
+      "status": "converged",
+      "training_sse_N2": 2.938166499455881e-10
+    },
+    {
+      "axle": "front",
+      "boundary_parameters": [
+        "C",
+        "E"
+      ],
+      "coefficients_BCDE": [
+        14.21126907617678,
+        3.0,
+        0.7337237524815355,
+        -0.9999994505943617
+      ],
+      "held_out_rmse_N": 0.0007893986366582907,
+      "iterations": 1131,
+      "selected": true,
+      "slip_half_width": 0.02,
+      "source_initial_sse_N2": 52858376.043032095,
+      "start": 1,
+      "status": "converged",
+      "training_sse_N2": 2.5071417016932867e-13
+    },
+    {
+      "axle": "front",
+      "boundary_parameters": [
+        "C",
+        "E"
+      ],
+      "coefficients_BCDE": [
+        14.211271819183253,
+        2.9999992046579633,
+        0.7337237681670858,
+        -1.0
+      ],
+      "held_out_rmse_N": 3.765147398059143e-05,
+      "iterations": 222,
+      "selected": false,
+      "slip_half_width": 0.16,
+      "source_initial_sse_N2": 29636188641.59459,
+      "start": 0,
+      "status": "converged",
+      "training_sse_N2": 1.341309275242447e-06
+    },
+    {
+      "axle": "front",
+      "boundary_parameters": [
+        "C",
+        "E"
+      ],
+      "coefficients_BCDE": [
+        14.21127198365394,
+        2.999999329236612,
+        0.7337237601888367,
+        -0.9999994708050912
+      ],
+      "held_out_rmse_N": 5.742771132121015e-06,
+      "iterations": 683,
+      "selected": true,
+      "slip_half_width": 0.16,
+      "source_initial_sse_N2": 29636188641.59459,
+      "start": 1,
+      "status": "converged",
+      "training_sse_N2": 3.1674555205088836e-08
+    },
+    {
+      "axle": "rear",
+      "boundary_parameters": [
+        "C",
+        "E"
+      ],
+      "coefficients_BCDE": [
+        17.02025725541278,
+        3.0,
+        0.8143746941389032,
+        -1.0
+      ],
+      "held_out_rmse_N": 2508.5757712570803,
+      "iterations": 265,
+      "selected": false,
+      "slip_half_width": 0.02,
+      "source_initial_sse_N2": 413796087.03892606,
+      "start": 0,
+      "status": "converged",
+      "training_sse_N2": 9453.087878833878
+    },
+    {
+      "axle": "rear",
+      "boundary_parameters": [],
+      "coefficients_BCDE": [
+        21.494833434823505,
+        2.1366757399980205,
+        0.910576836471837,
+        -0.005744741421493488
+      ],
+      "held_out_rmse_N": 210.62070390975498,
+      "iterations": 631,
+      "selected": true,
+      "slip_half_width": 0.02,
+      "source_initial_sse_N2": 413796087.03892606,
+      "start": 1,
+      "status": "converged",
+      "training_sse_N2": 0.02015908523109156
+    },
+    {
+      "axle": "rear",
+      "boundary_parameters": [],
+      "coefficients_BCDE": [
+        23.459984627771075,
+        1.9444195703892027,
+        0.9136016259132006,
+        -0.22580348858973265
+      ],
+      "held_out_rmse_N": 1.7552100165849764,
+      "iterations": 419,
+      "selected": true,
+      "slip_half_width": 0.16,
+      "source_initial_sse_N2": 8158026381.674128,
+      "start": 0,
+      "status": "converged",
+      "training_sse_N2": 4134.140142256489
+    },
+    {
+      "axle": "rear",
+      "boundary_parameters": [],
+      "coefficients_BCDE": [
+        23.459984633018564,
+        1.9444195709771737,
+        0.9136016258867019,
+        -0.22580348483968618
+      ],
+      "held_out_rmse_N": 1.7552098173237012,
+      "iterations": 399,
+      "selected": false,
+      "slip_half_width": 0.16,
+      "source_initial_sse_N2": 8158026381.674128,
+      "start": 1,
+      "status": "converged",
+      "training_sse_N2": 4134.140142256511
+    }
+  ],
+  "checks": {
+    "example_and_config_blobs": 6,
+    "max_reference_error_N": 2.5011104298755527e-12,
+    "tangent_and_zero_residual": true,
+    "target_count": 1500
+  },
+  "code_sha256": "5ce35976d3bffc55ddc9d27ccd77de1f0342d682dac516fe84c18c5b614158b6",
+  "evidence": "upstream fixture audit and synthetic parameter recovery",
+  "id": "ME-01-reference",
+  "input_rejections": {
+    "inputs/filtered/example_filtered.csv": "one all-zero sample, no excitation or temporal variation",
+    "inputs/sensor_data/example_raw/example_raw_cor.csv": "one all-zero sample, no excitation or temporal variation",
+    "inputs/sensor_data/example_raw/example_raw_gen.csv": "one all-zero sample, no excitation or temporal variation",
+    "inputs/sensor_data/example_raw/example_raw_imu.csv": "one all-zero sample, no excitation or temporal variation"
+  },
+  "inputs_sha256": {
+    "TUMFTM-LICENSE.txt": "f592bcbf313b53be94ca4bf4f38befd63fb5af2b9ec604c2855be11eefacffe1",
+    "fixtures.json": "935806e6ca9c1b66cf56b6fa3678f986cc7271898be449b8bc058d14888e19fa"
+  },
+  "protocol_sha256": "d09f6e23374d375a5b8e0f0836c1d8a716cefad795c215388a22d11c8fbcb9d9",
+  "summary": {
+    "front_low_rmse_N": 0.000789,
+    "front_wide_rmse_N": 6e-06,
+    "rear_low_rmse_N": 210.620704,
+    "rear_wide_rmse_N": 1.75521,
+    "zero_example_inputs_rejected": 4
+  },
+  "version": "1.0"
+}

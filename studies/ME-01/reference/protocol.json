@@ -1,0 +1,25 @@
+{
+  "id": "ME-01-reference",
+  "version": "1.0",
+  "evidence": "upstream fixture audit and synthetic parameter recovery",
+  "question": "Do the TUMFTM example files support identification, and can the published curve be recovered from known generated observations?",
+  "previous_sha256": {
+    "run.py": "6d75d8abc7aebdbffc5f6535fce393140a1dd45656ce2555e56bbcc171d33607",
+    "result.json": "81fef3a1cd7765e3ae64d3c821e13640028b81925f7b9446032f03746f2cd1dc",
+    "protocol.json": "0d99247f8b8625c2df57e0da596574f86f2a14f6c18da17aeff0249ea5ee59b2"
+  },
+  "inputs_sha256": {
+    "fixtures.json": "935806e6ca9c1b66cf56b6fa3678f986cc7271898be449b8bc058d14888e19fa",
+    "TUMFTM-LICENSE.txt": "f592bcbf313b53be94ca4bf4f38befd63fb5af2b9ec604c2855be11eefacffe1"
+  },
+  "source": "https://github.com/TUMFTM/Tire_Parameter_and_Uncertainty_Estimation/tree/d7ae2abfad0d23d530a141d42375dbdce4df3c13",
+  "reference_blobs": {
+    "src/utils/tiremodels.py": "3309751017cc382d43998422ac15b3121a789a56",
+    "src/param_fitting/param_fitting.py": "c7c458d670520d1d354c96f4a5b96177c42a6a22",
+    "LICENSE": "8d49f702dd64dac339b53427f21dd6cb797dbff5"
+  },
+  "source_check": "Confirm Git object identities for four example inputs, default Nelder values, configuration and MIT notice. Require time variation and nonzero motion before considering measured-data identification. Do not treat defaults as measurements.",
+  "design": "Generate exact forces from the upstream front and rear longitudinal parameters at 3500 N. Compare 41 uniformly spaced generated slips across ±0.02 and ±0.16. Weight by nearest neighbour onto 1500 targets. Reimplement bounded Nelder-Mead with fixed published S_H and S_V, source initial B,C,D,E, 2500 iterations and a second documented lower-C start (15, 1.2, 1.1, 0). Pick lowest SSE by training data only.",
+  "checks": "Independent trigonometric expression and small-slip derivative, exact zero SSE at generating coefficients, positive training improvement against default, disjoint slip and load test. Retain all boundary outcomes and iteration-limit failures.",
+  "primary": "Held-out force RMSE (N) for 4 off-grid positive slips and their negatives at each of 2500 and 4400 N. Synthetic recovery does not reproduce the original observation series, uncertainty estimates or paper."
+}
